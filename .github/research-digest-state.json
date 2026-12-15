@@ -489,6 +489,76 @@
     "times_seen": 1,
     "title": "Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid LLM Serving"
   },
+  "https://arxiv.org/abs/2612.15879v1": {
+    "first_seen": "2026-12-15",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Latent Quantization and Entropy Coding for CSI Feedback in Time-Varying Massive MIMO"
+  },
+  "https://arxiv.org/abs/2612.15928v1": {
+    "first_seen": "2026-12-15",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "LoopBit: Low-Bit Looped LLMs Whose Loops Learn to Refine"
+  },
+  "https://arxiv.org/abs/2612.15967v1": {
+    "first_seen": "2026-12-15",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Your Research Loop Is Measuring Noise: Accept Rules for Autonomous Experimentation"
+  },
+  "https://arxiv.org/abs/2612.16026v1": {
+    "first_seen": "2026-12-15",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Stand Alone, Improve Together: Distributed Error-Aware Collaborative Inference for Edge Large Language Models"
+  },
+  "https://arxiv.org/abs/2612.16389v1": {
+    "first_seen": "2026-12-15",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Trans-KV: Geometry-Decoupled Dual-Regime Streaming Quantization for Heterogeneous Long-Context KV Caches"
+  },
+  "https://arxiv.org/abs/2612.17631v1": {
+    "first_seen": "2026-12-15",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Hardware-Efficient Recurrent Neural Decoders for Surface Codes: Toward Real-Time FPGA Deployment"
+  },
+  "https://arxiv.org/abs/2612.17862v1": {
+    "first_seen": "2026-12-15",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Where Does 4-Bit Quantization Break the Safety of Vision-Language Models?"
+  },
+  "https://arxiv.org/abs/2612.18162v1": {
+    "first_seen": "2026-12-15",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Energy-Efficient Inference of Multi-Model Workloads on Mixed-Precision Accelerator Systems"
+  },
+  "https://arxiv.org/abs/2612.19709v1": {
+    "first_seen": "2026-12-15",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Your KV Cache Quantizer Forgot to Subtract the Mean: Pre-RoPE Offset Removal with PRO-KV"
+  },
+  "https://arxiv.org/abs/2612.20297v1": {
+    "first_seen": "2026-12-15",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Learning-Aware Rate Splitting for Decentralized Federated Learning over Wireless Graphs"
+  },
   "https://dev.to/ai_maya_063fc568e157562fd/ling-31-flash-and-the-71-hybrid-how-much-kv-cache-does-a-560b-model-need-at-1m-tokens-4oah": {
     "first_seen": "2026-10-19",
     "last_score": 6.0,
@@ -538,6 +608,20 @@
     "times_seen": 1,
     "title": "Only the Design of a Local LLM Eval Harness Survives \u2014 Rebuilding It for Qwen3.8 27B"
   },
+  "https://dev.to/sarantoon/qwen4-35b-a3b-ehluue-14gb-bnkaardcch-echkkhamaangkhng-ista-aelwecchaair-2ol8": {
+    "first_seen": "2026-12-15",
+    "last_score": 8.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Qwen4-35B-A3B \u0e40\u0e2b\u0e25\u0e37\u0e2d 14GB \u0e1a\u0e19\u0e01\u0e32\u0e23\u0e4c\u0e14\u0e08\u0e2d: \u0e40\u0e0a\u0e47\u0e01\u0e04\u0e33\u0e2d\u0e49\u0e32\u0e07\u0e02\u0e2d\u0e07 ISTA \u0e41\u0e25\u0e49\u0e27\u0e40\u0e08\u0e2d\u0e2d\u0e30\u0e44\u0e23"
+  },
+  "https://dev.to/sarantoon/qwen4-35b-a3b-pi-agent-gguf-diitrngaihn-aelamiikhesiiyaairbaang-2ogc": {
+    "first_seen": "2026-12-15",
+    "last_score": 8.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Qwen4-35B-A3B-Pi-Agent-GGUF \u0e14\u0e35\u0e15\u0e23\u0e07\u0e44\u0e2b\u0e19 \u0e41\u0e25\u0e30\u0e21\u0e35\u0e02\u0e49\u0e2d\u0e40\u0e2a\u0e35\u0e22\u0e2d\u0e30\u0e44\u0e23\u0e1a\u0e49\u0e32\u0e07"
+  },
   "https://dev.to/spicykim/what-a-32gb-gpu-actually-lets-you-run-locally-4bgc": {
     "first_seen": "2026-11-02",
     "last_score": 10.0,
@@ -551,6 +635,13 @@
     "status": "new",
     "times_seen": 1,
     "title": "AMD-specific fork of llama.cpp"
+  },
+  "https://github.com/51bodila/all-uncensored-ai": {
+    "first_seen": "2026-12-15",
+    "last_score": 668.8,
+    "status": "new",
+    "times_seen": 1,
+    "title": "51bodila/all-uncensored-ai"
   },
   "https://github.com/ARahim3/DigUp": {
     "first_seen": "2026-10-26",
@@ -572,6 +663,13 @@
     "status": "new",
     "times_seen": 1,
     "title": "AtomicBot-ai/atomic-agent"
+  },
+  "https://github.com/CVHub520/X-AnyLabeling": {
+    "first_seen": "2026-12-15",
+    "last_score": 1115.8,
+    "status": "new",
+    "times_seen": 1,
+    "title": "CVHub520/X-AnyLabeling"
   },
   "https://github.com/FrigadeHQ/hob": {
     "first_seen": "2026-11-02",
@@ -608,6 +706,13 @@
     "times_seen": 1,
     "title": "MODSetter/SurfSense"
   },
+  "https://github.com/MakazhanAlpamys/Soup": {
+    "first_seen": "2026-12-15",
+    "last_score": 1119.9,
+    "status": "new",
+    "times_seen": 1,
+    "title": "MakazhanAlpamys/Soup"
+  },
   "https://github.com/Michael-A-Kuykendall/shimmy": {
     "first_seen": "2026-11-09",
     "last_score": 601.5,
@@ -629,6 +734,13 @@
     "times_seen": 1,
     "title": "Osmantic/ODS"
   },
+  "https://github.com/PurpleDoubleD/locally-uncensored": {
+    "first_seen": "2026-12-15",
+    "last_score": 910.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "PurpleDoubleD/locally-uncensored"
+  },
   "https://github.com/QwenAudio/SenseVoice": {
     "first_seen": "2026-11-09",
     "last_score": 972.2,
@@ -649,6 +761,13 @@
     "status": "new",
     "times_seen": 1,
     "title": "altic-dev/FluidVoice"
+  },
+  "https://github.com/arnaudsm/Relecture": {
+    "first_seen": "2026-12-15",
+    "last_score": 26.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Show HN: Trained a 2B LLM for multilingual grammar checking"
   },
   "https://github.com/codewhale-hq/Codewhale": {
     "first_seen": "2026-11-23",
@@ -677,6 +796,13 @@
     "status": "new",
     "times_seen": 1,
     "title": "dograh-hq/dograh"
+  },
+  "https://github.com/getumbrel/llama-gpt": {
+    "first_seen": "2026-12-15",
+    "last_score": 1092.1,
+    "status": "new",
+    "times_seen": 1,
+    "title": "getumbrel/llama-gpt"
   },
   "https://github.com/haschka/qe": {
     "first_seen": "2026-12-07",
@@ -708,9 +834,10 @@
   },
   "https://github.com/open-multi-agent/open-multi-agent": {
     "first_seen": "2026-10-19",
-    "last_score": 700.5,
+    "last_score": 711.0,
+    "last_seen": "2026-12-15",
     "status": "new",
-    "times_seen": 1,
+    "times_seen": 2,
     "title": "open-multi-agent/open-multi-agent"
   },
   "https://github.com/qybaihe/bla": {
@@ -797,6 +924,13 @@
     "times_seen": 1,
     "title": "Liquid AI Ships LFM2.5-230M with llama.cpp, MLX, vLLM, SGLang, and ONNX Support for On-Device Inference - MarkTechPost"
   },
+  "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZ2tKdV9JVVp1SzM2UHVZTXFfb2FQTUhVc0pZdnFUdW5HdV9xeGg3Sng0eGF3NUp1b2R5cEgyeTlSUDFnX2RMaW0xbjJpQlpvcUJsWXJlVnpNb2wzdFEtdDg0NEs3TDc1NUNRWFV0eFlVWTRHTHpvcEIzOGtMVlFCdzJranc0TDVOaHJmMWl4dlQxSmxZY0JPSDZfVkRob0lMdW5QR3JMZ1UxR0NROHVzeUY2emtOeGpzSnZ0RDcyOHNkRXhVdklGZUF2eU9ETlJqN0U4MTA3cw?oc=5": {
+    "first_seen": "2026-12-15",
+    "last_score": 4.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "JeffyG Qwen4-35B-A3B llama.cpp agent speed - ServeTheHome"
+  },
   "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQY1g4S0xRRVV6Wkx6TU1SamRtQ2NJSFllRmtza29VeGVGNWpyOGVkLUVrMUkyS19xWjF0TzE1QXRmc2E0TVItU3dhV1E2SzJxa3RuRzcxSXdCSXBkNG1Ca0N3dU1fOUdBMk5KMFZrMFRWcF95NWYyX2JFS0ZFV1NPNzM0eVZDSXotRHVwV0tYV3dScmxNTWVGb3VHeFdqWGJpTmtYVGVraGRHUTZZYUp5aFd6UHcwdFhEN0dibFYtNVJMaUwtUlY4bzNKY3NuQ284SjBnS3k2cWI0LWhDbkI0?oc=5": {
     "first_seen": "2026-10-19",
     "last_score": 6.0,
@@ -810,6 +944,13 @@
     "status": "new",
     "times_seen": 1,
     "title": "llama.cpp GGUF Parser Flaws: Critical Integer Overflow Enables Arbitrary Reads in Every Local AI Stack - Tech Times"
+  },
+  "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1fMmwwcXlDQ0F3bGVzaF96UjhyUE1GRW5xRXRwVTRWVXE5WlRxNzVWb1BreEktSFpULWtjWm1BT3VrZw?oc=5": {
+    "first_seen": "2026-12-15",
+    "last_score": 4.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "llama.cpp v0.6.0 adds Clef support for text and vision - Digg"
   },
   "https://news.google.com/rss/articles/CBMiREFVX3lxTFBQYXVvaVMtd0ZkQmN0czVral8zNTQ0Wm0ySGRfS3l2VDRaLURDRzlsZUE0WjZMOElPLUtvODJEWjdvWXJB?oc=5": {
     "first_seen": "2026-11-30",
@@ -849,8 +990,9 @@
   "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93cDN4aVVSYUEwZ3diazk3YlprZEZyakZFN0lndEVBRHRvX3lQWUJLSHp4RkVJR3Vqc3UwdjNTWDBRanJCTmcxOXBnamVRSzNiSUQ0Vk56OVhrajlWVHhxc2pyNEY?oc=5": {
     "first_seen": "2026-10-19",
     "last_score": 6.0,
+    "last_seen": "2026-12-15",
     "status": "new",
-    "times_seen": 1,
+    "times_seen": 2,
     "title": "Intel Releases OpenVINO 2026.1 With Backend For Llama.cpp, New Hardware Support - Phoronix"
   },
   "https://news.google.com/rss/articles/CBMiakFVX3lxTE9leW92VWN1eC01NTViUTN2b2RpX0d4Z3F5cmxURVFycFJIb250TXZjRkVQTEg3NVRYWlRfQXVMaFJGU2JHa1JMdEJMY2MwNlRHdHdYNG5POThWY1hiVTVsa21rVGdEeWNac2c?oc=5": {
@@ -982,8 +1124,9 @@
   "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeXdXMmhSNVFGZWk5amVEbWF3RlNLTWtoMWpzMnlYMlBUWV8weVEzWTNERHhYTE5abXdROFlHMjhRb05wcUZYRXNueEM1VnI3cVIzdWowY0JHUUlvMlpPMVFoQXVqYTJTV3lKS1Jad1BfenY0VEhIN2JOU0Q4bkhtbHlpSndJZnZxUTFCTQ?oc=5": {
     "first_seen": "2026-10-19",
     "last_score": 6.0,
+    "last_seen": "2026-12-15",
     "status": "new",
-    "times_seen": 1,
+    "times_seen": 2,
     "title": "Most people use Ollama or llama.cpp for local LLMs, but these are the tools I switch to when it gets serious - XDA"
   },
   "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOHdUU2RzRUtIQThrcXRycWVva09DMVlEUWJvM1ljdnh2ZVJnay10WHMzM1l3aTZrNUNXR2F0dmxmMTFPT2dIWUNVOXVwSXRUMHhyMEI4Ry1CQ1NFVUJCa28zbzBxVENNbG5vX3JGalNvQ1d3VTBjWUhNY3pwaTFLdm1fbUs4ZjRFM2pLWV9MYw?oc=5": {
@@ -1101,8 +1244,9 @@
   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdHpQWE1RQnBiR1g1M0xCem5BWkkya3pfMHRrTnlLR3V1WDR3WlVKUHZLVXBUYmhwZ015NHZ3aGhmMjF0SkVlckxpV2YyVkRqVkx2NDBEWEFxSGp3NUROLXpaT3dpREFYNzhrMGtCT1RVcDluRkdMdGRqbFVZTndLY2czdnNHR3I1a29iR0pjSWpFNGdzemcwNm9sUmhoOHdVYnlEZEpmRGc?oc=5": {
     "first_seen": "2026-10-19",
     "last_score": 4.0,
+    "last_seen": "2026-12-15",
     "status": "new",
-    "times_seen": 1,
+    "times_seen": 2,
     "title": "I moved my local models from Ollama to llama.cpp, and the reason I stayed has nothing to do with speed - XDA"
   },
   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeXpydThvTE9jS3pjNEpPc2d2ZFczajExR2UwbHVQRXRaM0VZZVVwYWFnRjZpa3p4ZkJzcFItQWxvTU04d3picGVlR3ZWUGYtODl3UkI2QWRmbDl0bHhjU2pkMmRZRzVpcmY5MnNmZ0lFZjdRdHdJczcweVZOS1NZZjRscmwwRmV2OUREUU1aWjBKTzRnU3pSZ1pNTVlEaWtfQlVBbWtUdWJlZw?oc=5": {
@@ -1111,6 +1255,13 @@
     "status": "new",
     "times_seen": 1,
     "title": "Amazon SageMaker llama.cpp Deployment Turns Chat Models Into Decision Infrastructure - remio"
+  },
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUDBHYTh0aHZBUHZsQmlUaHVuTzRvX1FBVjRTNDFLcGw2R3hXX3k3ejhPR1lNRE1Db2RTY3kyMFRSVDR2cmhHYks0SW1yT3BRWl9VQi1Cdm50Y19MUVZMLW9lLTI0c0ZYU2RBYWNrZGJNNHN2Vkt0WEJhdDlMa3NkZ2hLdFNDNUFRWTVuTllOZ1NLWXRubzRfSnNPeVFJLU5oaWMtbHl0S3VIUdIBrwFBVV95cUxPWUFfdURGWmh4MFlpS3VOS2FFTFpHYlBNUkE4ZDlqWExMRXhETmlobWFaM091MGFoLVoxczRMRXBJZUtUZlg0OURfNmFQN2pKTzlrajhmamV3RVhtV0NnZVdJcWtJWk5jR2poci02aFJYN3JmS21yXzUtd2JBb1FpMDFXM1RZZl95bnluTE8xWDRMWU9XbUlTQ1NvU3BkajV1bXpNRmpuYm5DdllESk1n?oc=5": {
+    "first_seen": "2026-12-15",
+    "last_score": 4.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Amazon EC2 C9a Enters Preview on 6th Gen AMD EPYC, With AWS Citing Up to 37% Faster CPU Inference - StorageReview.com"
   },
   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeEJ4aV9QaE94bk16SU93TlNmbjd1cFRoQXBNSjZONzYzNmJwcUZyeExsUkJ1V0ozSUhHeTU4ZW1TX1dybkg0bzBtYy1Nbl92Tk4wbk5VMjFzejVCMWNZcFNZUTBlRkRGNl9wRG54dHlEUTNGRlVYRmdxc0FhWkxtbUV5Z1FJekR5VFBPZVRIZm9nZjFDVEZXOEN2TkVPWUk5a0hORWNvdDktaVk?oc=5": {
     "first_seen": "2026-10-26",
