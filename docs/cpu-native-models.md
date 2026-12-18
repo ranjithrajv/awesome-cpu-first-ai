@@ -47,6 +47,7 @@ The sweet spot for CPU inference. Q4 quantized these fit in 2–5 GB RAM and run
 | [Llama 3.2 1B](https://huggingface.co/meta-llama/Llama-3.2-1B) | 1B | ~0.7 GB | llama.cpp, ONNX Runtime | 60+ tok/s on modern CPU | Good for classification/rewriting |
 | [DeepSeek-R1-Distill-Qwen-7B](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B) | 7B | ~4.5 GB | llama.cpp Q4_K_M | 18–22 tok/s on Graviton4 | [Arm walkthrough](../README.md#mixture-of-experts-on-cpu) |
 | [Qwen3-Coder-8B](https://qwenlm.github.io/blog/qwen3-coder/) | 8B | ~5 GB | llama.cpp, eLLM | 15–25 tok/s on desktop CPU | Code generation, uses L3 cache well |
+| [Terminus 1 (GGUF)](https://huggingface.co/compactintelligence-ai/Terminus-1-GGUF) | 1.57B | 1.30 GB | llama.cpp (b10829+), Ollama | ~22 tok/s on 4 Xeon CPU threads (`llama-bench` 22.3 ± 0.70); 248 tok/s prompt | Open-weights model for English + 7 Indian languages with a rebuilt 65,536 vocab; built by Varun Daiya; free for research, and free commercially below USD 1M annual revenue |
 
 ---
 
