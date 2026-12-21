@@ -559,6 +559,76 @@
     "times_seen": 1,
     "title": "Learning-Aware Rate Splitting for Decentralized Federated Learning over Wireless Graphs"
   },
+  "https://arxiv.org/abs/2612.29311v1": {
+    "first_seen": "2026-12-21",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "ReAdam: Reformulating Adam for Low-bit Quantization"
+  },
+  "https://arxiv.org/abs/2612.29601v1": {
+    "first_seen": "2026-12-21",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Internalizing Dense Recommendation Knowledge for Generative Recommendation via Progressive Transfer"
+  },
+  "https://arxiv.org/abs/2612.29673v1": {
+    "first_seen": "2026-12-21",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "SuperFloat: A Parameter-Aware Numeric Format for Efficient Deep Learning Inference"
+  },
+  "https://arxiv.org/abs/2612.29741v1": {
+    "first_seen": "2026-12-21",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "A JEPA World Model at Two Bits per Weight: Leech Lattice Codes Compound Slower and Plan Better than Scalar GPTQ"
+  },
+  "https://arxiv.org/abs/2612.30238v1": {
+    "first_seen": "2026-12-21",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "BBQ: Regularizing Binary Scalar Quantization via Batch Normalization"
+  },
+  "https://arxiv.org/abs/2612.30433v1": {
+    "first_seen": "2026-12-21",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "VQ-LLMTS: Vector Quantization-based Large Language Models for Time Series Forecasting and Understanding"
+  },
+  "https://arxiv.org/abs/2612.30519v1": {
+    "first_seen": "2026-12-21",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Quantum-Inspired Hyperparameter Optimization for Driver Monitoring Models"
+  },
+  "https://arxiv.org/abs/2612.30649v1": {
+    "first_seen": "2026-12-21",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Compile-Time Loading Calibration for Tall ReRAM Crossbars with 2-Bit Block-Scaled Weights"
+  },
+  "https://arxiv.org/abs/2612.30929v1": {
+    "first_seen": "2026-12-21",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Role-GAD: Role-Aware Graph Anomaly Detection via Dual-Codebook Vector Quantization"
+  },
+  "https://arxiv.org/abs/2612.31103v1": {
+    "first_seen": "2026-12-21",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Joint Runtime Optimization of Expert Count and Precision for Efficient On-Device MoE Inference"
+  },
   "https://dev.to/ai_maya_063fc568e157562fd/ling-31-flash-and-the-71-hybrid-how-much-kv-cache-does-a-560b-model-need-at-1m-tokens-4oah": {
     "first_seen": "2026-10-19",
     "last_score": 6.0,
@@ -580,6 +650,13 @@
     "times_seen": 1,
     "title": "A local LLM for coding on a 20 GB GPU"
   },
+  "https://dev.to/aws-builders/the-same-strands-agent-on-gemma-4-twice-as-fast-on-an-8-gb-rtx-3050-5288": {
+    "first_seen": "2026-12-21",
+    "last_score": 8.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "The Same Strands Agent on Gemma 4, Twice as Fast on an 8 GB RTX 3050"
+  },
   "https://dev.to/dev_rishav/running-a-local-llm-on-a-12gb-gpu-a-practical-starter-guide-4kk3": {
     "first_seen": "2026-11-30",
     "last_score": 12.0,
@@ -587,12 +664,26 @@
     "times_seen": 1,
     "title": "Running a Local LLM on a 12GB GPU: A Practical Starter Guide"
   },
+  "https://dev.to/dm_maslennikov/three-new-open-agent-models-vs-896-prompt-injections-one-perfect-score-and-an-uncensored-copy-5063": {
+    "first_seen": "2026-12-21",
+    "last_score": 8.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Three new open agent models vs 896 prompt injections: one perfect score, and an uncensored copy that deletes files"
+  },
   "https://dev.to/gautammanak1/qualcomm-deep-dive-3al5": {
     "first_seen": "2026-12-07",
     "last_score": 6.0,
     "status": "new",
     "times_seen": 1,
     "title": "Qualcomm \u2014 Deep Dive"
+  },
+  "https://dev.to/gde/the-same-strands-agent-on-gemma-4-twice-as-fast-on-an-8-gb-rtx-3050-4cjc": {
+    "first_seen": "2026-12-21",
+    "last_score": 8.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "The Same Strands Agent on Gemma 4, Twice as Fast on an 8 GB RTX 3050"
   },
   "https://dev.to/gpunz/a-coding-agent-on-your-own-model-opencode-qwen-code-and-more-2l34": {
     "first_seen": "2026-11-16",
@@ -643,11 +734,19 @@
     "times_seen": 1,
     "title": "51bodila/all-uncensored-ai"
   },
-  "https://github.com/ARahim3/DigUp": {
-    "first_seen": "2026-10-26",
-    "last_score": 583.8,
+  "https://github.com/ACE-Music/ACE-Music-V1-Flash": {
+    "first_seen": "2026-12-21",
+    "last_score": 705.8,
     "status": "new",
     "times_seen": 1,
+    "title": "ACE-Music/ACE-Music-V1-Flash"
+  },
+  "https://github.com/ARahim3/DigUp": {
+    "first_seen": "2026-10-26",
+    "last_score": 711.5,
+    "last_seen": "2026-12-21",
+    "status": "new",
+    "times_seen": 2,
     "title": "ARahim3/DigUp"
   },
   "https://github.com/AienTech/dossier": {
@@ -656,6 +755,13 @@
     "status": "new",
     "times_seen": 1,
     "title": "AienTech/dossier"
+  },
+  "https://github.com/AtomicBot-ai/Atomic-Chat": {
+    "first_seen": "2026-12-21",
+    "last_score": 416.1,
+    "status": "new",
+    "times_seen": 1,
+    "title": "AtomicBot-ai/Atomic-Chat"
   },
   "https://github.com/AtomicBot-ai/atomic-agent": {
     "first_seen": "2026-11-30",
@@ -769,6 +875,13 @@
     "times_seen": 1,
     "title": "Show HN: Trained a 2B LLM for multilingual grammar checking"
   },
+  "https://github.com/beautifulrem/forge-neo-remi": {
+    "first_seen": "2026-12-21",
+    "last_score": 402.3,
+    "status": "new",
+    "times_seen": 1,
+    "title": "beautifulrem/forge-neo-remi"
+  },
   "https://github.com/codewhale-hq/Codewhale": {
     "first_seen": "2026-11-23",
     "last_score": 4119.7,
@@ -811,6 +924,13 @@
     "times_seen": 1,
     "title": "Qe \u2013 Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp"
   },
+  "https://github.com/jesdga95/basalt": {
+    "first_seen": "2026-12-21",
+    "last_score": 908.3,
+    "status": "new",
+    "times_seen": 1,
+    "title": "jesdga95/basalt"
+  },
   "https://github.com/lemonade-sdk/lemonade": {
     "first_seen": "2026-11-09",
     "last_score": 616.0,
@@ -831,6 +951,13 @@
     "status": "new",
     "times_seen": 1,
     "title": "mw00/project-maya"
+  },
+  "https://github.com/niedev/RTranslator": {
+    "first_seen": "2026-12-21",
+    "last_score": 1083.2,
+    "status": "new",
+    "times_seen": 1,
+    "title": "niedev/RTranslator"
   },
   "https://github.com/open-multi-agent/open-multi-agent": {
     "first_seen": "2026-10-19",
@@ -860,6 +987,13 @@
     "status": "new",
     "times_seen": 1,
     "title": "simplexai-labs/linger"
+  },
+  "https://github.com/sudiptacmd/homedroid": {
+    "first_seen": "2026-12-21",
+    "last_score": 439.4,
+    "status": "new",
+    "times_seen": 1,
+    "title": "sudiptacmd/homedroid"
   },
   "https://github.com/supertone-oss-archive/supertonic": {
     "first_seen": "2026-12-07",
@@ -959,6 +1093,13 @@
     "times_seen": 1,
     "title": "llama.cpp adds decision-model support through `/v1/systemone` - Digg"
   },
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE00VWMwMDRlODFUZlcyeUZmcnF6WU52bkRlaTlERlZVQmRsdVhzOFJXSWVVMkEtRzJsQ3lldDBfMW9mY1RiZVFBYlpLSjJzTXNJRTZsWW5UNA?oc=5": {
+    "first_seen": "2026-12-21",
+    "last_score": 6.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "From Geek Project to AI Infrastructure: How llama.cpp Reshaping Local LLM Ecosystems - Baidu AI Cloud"
+  },
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SWUVqR3FmWS00ZDdhUEpqa1N0cDd0V0hnZjdfd3FOS1ZVNzVCaUhPc2RXMS1kLWZkTEtORzhrbWZPSEhaUmJVNFNPYzh6ZnJzN2lMN0hTYTdjZmhG?oc=5": {
     "first_seen": "2026-11-16",
     "last_score": 4.0,
@@ -1001,6 +1142,13 @@
     "status": "new",
     "times_seen": 1,
     "title": "What else is included in the 'GGUF' file format used by llama.cpp for AI language models, besides weights? - GIGAZINE"
+  },
+  "https://news.google.com/rss/articles/CBMib0FVX3lxTE94dmVRZVdTLTF2QnpuYlZDcDhqSlNfRDY4Ykc0UWhaWU9CQURxWDJMNFVaVzcxREV0TGNmckRQajBLRU05TGtrNjYwdWp6Q19uSmlPRkVranRXZU9iSFAwbWVMcDUyOXJUQnczSWxSOA?oc=5": {
+    "first_seen": "2026-12-21",
+    "last_score": 4.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "llama.cpp - Two options to fit more context - Korben"
   },
   "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MN3ZCaS1UU3lZRVdFd080bGd1X2lLTG1VWFZYbWRiWGxfZXp5X1FReWNVNDlGdEZmUWZRYmpKaV9uNjlQVGFXUFptRnEwLURoU0JpeFZEQ0p6Uk1kRHdEMmFPM2I3b2JDMFpuTlhzaw?oc=5": {
     "first_seen": "2026-11-23",
@@ -1241,6 +1389,13 @@
     "times_seen": 1,
     "title": "llama.cpp v1.0.0, what changes for developers - Meteora Web"
   },
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaDZmT3UwaVpKTTNhXzFUam9TV2hOem9yRDByMkhVVFhXUlFGLVpzbUtMTGtaYi1POWR4cXBOdW9fc3NKMmQ4cHo0T0FQRUREWnM1ZG1URmhxWnYtNElYVHd3Tld1YWdPN2s4czluSHQ2dlkxVkFvbW1rS1hpejdqQkVYcGdDemE1bHp0SFdSREI4TlhFU2ZGUzlmY0FLMnc1Q1htdTFLQQ?oc=5": {
+    "first_seen": "2026-12-21",
+    "last_score": 6.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "My GPU had room for nearly twice the context llama.cpp was giving my local LLM, and one change unlocked it - XDA"
+  },
   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdHpQWE1RQnBiR1g1M0xCem5BWkkya3pfMHRrTnlLR3V1WDR3WlVKUHZLVXBUYmhwZ015NHZ3aGhmMjF0SkVlckxpV2YyVkRqVkx2NDBEWEFxSGp3NUROLXpaT3dpREFYNzhrMGtCT1RVcDluRkdMdGRqbFVZTndLY2czdnNHR3I1a29iR0pjSWpFNGdzemcwNm9sUmhoOHdVYnlEZEpmRGc?oc=5": {
     "first_seen": "2026-10-19",
     "last_score": 4.0,
@@ -1284,12 +1439,26 @@
     "times_seen": 1,
     "title": "Serving a Local LLM to Several Users: Ollama, LM Studio, llama.cpp and vLLM Benchmarked - SitePoint"
   },
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaTZHUzVfWkg1eW9MRjJVWHBZV01zOVZ6MmYwLWg2RjhxMzV0UXJwMmhqMU5rV2Rjc3l1NndEMGdzcTctVk53NzE1OTVtazJCMVdIb0ZiNHJTd1pnV1RfNWJVcjdFY2dZOXRvcUZxalA0Njc5dFJzb0diVDdVU1FrT09iMzJmcW5HSDcwcVFIbHB0VjZwR05JRTdoNU9PWktEa1VQMmRaaFhYVWl6MlNIYw?oc=5": {
+    "first_seen": "2026-12-21",
+    "last_score": 6.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "27B AI Model Runs on 12GB RTX 4070 Ti: Quantization and llama.cpp Settings - Windows Forum"
+  },
   "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcldseERzcm8xTG1qLXBicmpQa2dYZVp0YWZZSmlJdWp6SkNMWGpXTFoyUURZMkRtUV92WGM3bWNybUd5ZldGOTdyaW03aXFmQ0NCeFhoYzlaZndLWXI1OV9CTFJ6b3VYMGRzMEFXbGRTQlhjTlVoeHJnY0h5NjJGUWtuWU9jaEdvMmZvak9IeFgtSkY1OTZGYXA0Y0FjbUpkd3otVUtqakZUYWV3QWtET0ln?oc=5": {
     "first_seen": "2026-11-02",
     "last_score": 4.0,
     "status": "new",
     "times_seen": 1,
     "title": "A wave of narrow AI inference engines is beating vLLM and llama.cpp at their own game - Startup Fortune"
+  },
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaXVGc2NEMy1VUmxZdHB5RGJTSnZ5Y3VqQU5ZaGxnU2xvQndKWFJ1M2lJeFVBN0VBLThnUERQRDJTVlA4SW91dVh4eWlnUzF3VG10OTNhXzlWazBkQ0F4SncyLW1YRUJsUjlnQ2RQc29vcUppLW1ISUptUlBWRHdybDE4T2ljdUFvd0s2N0ZRdUM1TGFBSGJIN1UwQmIzNzhxT0V2c05kMjNNYmlYXzJzcnk2d3c?oc=5": {
+    "first_seen": "2026-12-21",
+    "last_score": 4.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "I tried Ollama, llama.cpp, and vLLM, but LM Studio is the only one that made local AI click - How-To Geek"
   },
   "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYldjNmtGRDk3aFpLdVJDR3ZRSTFJUjdCNzQ0U3FTQ0dxVHJfbHpxQ2RxU1owUUl6VEFfVWJ6aUVRaXFuRktLdXJxV0ptdTB3Vk1tcGg5bGQteGcza0l5MmZ5bHJpTFRCaHA5eTBjdllQdlNyeldNcjRPRDZkRllPMWxfc24wN1JEX0NHUGlRZzhjckl2dzZ0WDNKcGNWZ2NSM253OW1kRC1LaU5WNE9FYlZwZEE?oc=5": {
     "first_seen": "2026-12-07",
