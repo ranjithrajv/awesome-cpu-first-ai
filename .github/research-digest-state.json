@@ -629,6 +629,76 @@
     "times_seen": 1,
     "title": "Joint Runtime Optimization of Expert Count and Precision for Efficient On-Device MoE Inference"
   },
+  "https://arxiv.org/abs/2612.37417v1": {
+    "first_seen": "2026-12-28",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Two-pass Trajectory Calibration for Post-training Quantization"
+  },
+  "https://arxiv.org/abs/2612.37948v1": {
+    "first_seen": "2026-12-28",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "SLICE: Portable Intermittent Neural Inference with Application-Controlled Persistence"
+  },
+  "https://arxiv.org/abs/2612.38243v1": {
+    "first_seen": "2026-12-28",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "DynAI: Coupled Dynamic Behavior Synthesis for Frontier LLM System Simulation"
+  },
+  "https://arxiv.org/abs/2612.39043v1": {
+    "first_seen": "2026-12-28",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "SERESA: Selective Recurrence Restriction for State Space Duality Acceleration"
+  },
+  "https://arxiv.org/abs/2612.39059v1": {
+    "first_seen": "2026-12-28",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Production Debiasing of Open Multilingual MoE Models: Same-Base Distillation, Orthogonal Merging, and Safety Recovery"
+  },
+  "https://arxiv.org/abs/2612.39875v1": {
+    "first_seen": "2026-12-28",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Quantized Tensor-Train Compressed Neural Operators for 3D Extended-Magnetohydrodynamics Simulation"
+  },
+  "https://arxiv.org/abs/2612.40589v1": {
+    "first_seen": "2026-12-28",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Layer-wise Adaptive Gradient Compression with Generalized Error Estimation"
+  },
+  "https://arxiv.org/abs/2612.40738v1": {
+    "first_seen": "2026-12-28",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "MacroFit: Hardware-Efficient Macro Scaling for MXFP4 Quantization"
+  },
+  "https://arxiv.org/abs/2612.40897v1": {
+    "first_seen": "2026-12-28",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "How Many Bits Does Intelligence Need? A Three-Term First-Principles Law Connecting Bit-Plane Arithmetic, Fisher Water-Fi"
+  },
+  "https://arxiv.org/abs/2612.41052v1": {
+    "first_seen": "2026-12-28",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online"
+  },
   "https://dev.to/ai_maya_063fc568e157562fd/ling-31-flash-and-the-71-hybrid-how-much-kv-cache-does-a-560b-model-need-at-1m-tokens-4oah": {
     "first_seen": "2026-10-19",
     "last_score": 6.0,
@@ -663,6 +733,13 @@
     "status": "new",
     "times_seen": 1,
     "title": "Running a Local LLM on a 12GB GPU: A Practical Starter Guide"
+  },
+  "https://dev.to/devliamdb/wishai-create-your-own-ai-simply-efficiently-and-even-with-a-crappy-pc-f5n": {
+    "first_seen": "2026-12-28",
+    "last_score": 10.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "WishAI \ud83e\udde0 - Create your own AI\u2014simply, efficiently, and even with a crappy PC."
   },
   "https://dev.to/dm_maslennikov/three-new-open-agent-models-vs-896-prompt-injections-one-perfect-score-and-an-uncensored-copy-5063": {
     "first_seen": "2026-12-21",
@@ -755,6 +832,13 @@
     "status": "new",
     "times_seen": 1,
     "title": "AienTech/dossier"
+  },
+  "https://github.com/Anil-matcha/open-skydive": {
+    "first_seen": "2026-12-28",
+    "last_score": 500.5,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Anil-matcha/open-skydive"
   },
   "https://github.com/AtomicBot-ai/Atomic-Chat": {
     "first_seen": "2026-12-21",
@@ -861,6 +945,13 @@
     "times_seen": 1,
     "title": "RapidAI/RapidOCR"
   },
+  "https://github.com/SciSharp/LLamaSharp": {
+    "first_seen": "2026-12-28",
+    "last_score": 384.1,
+    "status": "new",
+    "times_seen": 1,
+    "title": "SciSharp/LLamaSharp"
+  },
   "https://github.com/altic-dev/FluidVoice": {
     "first_seen": "2026-12-07",
     "last_score": 1347.6,
@@ -931,6 +1022,13 @@
     "times_seen": 1,
     "title": "jesdga95/basalt"
   },
+  "https://github.com/leejet/stable-diffusion.cpp": {
+    "first_seen": "2026-12-28",
+    "last_score": 852.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "leejet/stable-diffusion.cpp"
+  },
   "https://github.com/lemonade-sdk/lemonade": {
     "first_seen": "2026-11-09",
     "last_score": 616.0,
@@ -951,6 +1049,13 @@
     "status": "new",
     "times_seen": 1,
     "title": "mw00/project-maya"
+  },
+  "https://github.com/nicedreamzapp/claude-code-local": {
+    "first_seen": "2026-12-28",
+    "last_score": 373.7,
+    "status": "new",
+    "times_seen": 1,
+    "title": "nicedreamzapp/claude-code-local"
   },
   "https://github.com/niedev/RTranslator": {
     "first_seen": "2026-12-21",
@@ -974,12 +1079,26 @@
     "times_seen": 1,
     "title": "qybaihe/bla"
   },
+  "https://github.com/raullenchai/Rapid-MLX": {
+    "first_seen": "2026-12-28",
+    "last_score": 430.5,
+    "status": "new",
+    "times_seen": 1,
+    "title": "raullenchai/Rapid-MLX"
+  },
   "https://github.com/royshil/obs-backgroundremoval": {
     "first_seen": "2026-11-23",
     "last_score": 471.6,
     "status": "new",
     "times_seen": 1,
     "title": "royshil/obs-backgroundremoval"
+  },
+  "https://github.com/simplexai-labs/PolyStrata": {
+    "first_seen": "2026-12-28",
+    "last_score": 326.8,
+    "status": "new",
+    "times_seen": 1,
+    "title": "simplexai-labs/PolyStrata"
   },
   "https://github.com/simplexai-labs/linger": {
     "first_seen": "2026-11-30",
@@ -1022,6 +1141,13 @@
     "status": "new",
     "times_seen": 1,
     "title": "Show HN: WebBrain \u2013 Open-source browser agent for local LLMs (Ollama, llama.cpp)"
+  },
+  "https://github.com/xlite-dev/lite.ai.toolkit": {
+    "first_seen": "2026-12-28",
+    "last_score": 445.4,
+    "status": "new",
+    "times_seen": 1,
+    "title": "xlite-dev/lite.ai.toolkit"
   },
   "https://github.com/xorbitsai/inference": {
     "first_seen": "2026-11-09",
@@ -1072,12 +1198,26 @@
     "times_seen": 1,
     "title": "Intel OpenVINO 2026.1 integrates llama.cpp with Wildcat Lake and - igor\u00b4sLAB"
   },
+  "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNREZBRTRaV2xIVnFyV0RlNWNnYzBYdkk0ckdndlZpeFNXMFNhd09RMEl6Z2JNV3MwU2J4aVJ5dFEwY3QwOUVhU0JxR2Jlc21NMXBhemZvcnBKcmVKVVMyejdOVUtMSUcyb2Z5YUxnWWpIdDZTMkhTUjJEMHdhcWFkRnBJeG9mOEJmZ0Nqc0MzUmF5aE4tVzUxTHJLMWJ1VXo1cG00ZnRPZTRDZHpHemZFRE9zUzlkX05LcUVhWlVhOEJaQ1FoVHdVWVZlaHpYVlhvYmVIUzBhYzByMWRDMEFPZ2E2b1d3NE3SAewBQVVfeXFMT3QxZE9vMkE4a1JFMzZEUGlReWk2WEtGaEhOU2x4TmdZRWFZV09DaEdMVW04SThWdGpnc0hEWGFGRzI3c2NrN21JdGthQzhDdjVhMDFlRnFUakZ1VU43NUV2bzByQ2ZYSEdZNklEbVRmU0ZpYzdYMW1EcUh5SEdxcXRsOGJoMXIxN2VsZi1CZXlJSnZCM1lwalFCT0Z3TTR2M0JQVFZQa05yRHVBWDRZOWFqdWN3dUVBNzhyUjIwQTFqNUpjX2k1el91RkFMdWdoYW1UcU5ZNDZoUTNHWjVWREdmbnkzMlkyRFBLQ0E?oc=5": {
+    "first_seen": "2026-12-28",
+    "last_score": 4.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "NVIDIA\u2019s RTX 3090 Runs Alibaba\u2019s Qwen4 35B AI at Over 300 Tokens per Second Without Windows, Linux, or CUDA, 2.6x Faster"
+  },
   "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMkN5R3F3SHdzUGgyTjlLcFVQQ1hoR0UxQ0g0SHVsa0xaRjdVZ3lvSjdia05HRHBlai1SaFR3NVdkV1I0bDkzTHFFNGNFbVdjOHpoRWpia094RTgzU29MdnRQSWU3SmJ6R2FLTWpOdWU1MnJjdlpvTVNjN0o5cE85eFQxUVNmTURTbXZTVDFqdDcyZnhLNGlxa0poQmJNMTdSWU1wTDlaVlFoQ201T0ptQV93aVZUYmd6UmtJa3VfYWVDUkN1Z01YS2Q3SGZZM0VjMzVOOU81REh5ZHFuN0NIUUhvTjRham8?oc=5": {
     "first_seen": "2026-11-23",
     "last_score": 8.0,
     "status": "new",
     "times_seen": 1,
     "title": "llama.cpp GGUF Parser Flaws: Critical Integer Overflow Enables Arbitrary Reads in Every Local AI Stack - Tech Times"
+  },
+  "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQalRMWW54dUoxNlM3X2cxMTU2bVBneFp4SkpZQ3A4WjJMVlMxTG1xTDZSN3B4NDdOUDR3ZkFPTjduOERiQUVYUTVvdnlUN3I5UXNIV2hlSXM1dndXZk9LeUM2Z1BTOS02UHo3VlpRN1hpak5mdXpQaEI5YVdteUNmUThqc3VCNm9zcDFCY2xnZlltZ2JvTkZDU0JCSTlFZllySjBCUWVjOGMwNmtBTTMtYUxWNEI1RWwxQmZXaUpIeVdNWFZLZkNkMXUtM0NPNmNjak1GZm1WaFUtUFU1dERxRjNubC1Cbjh4VXRUcnV1Y05NRmJK?oc=5": {
+    "first_seen": "2026-12-28",
+    "last_score": 8.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Shard: pool compute and memory across Macs and Windows PCs over Ethernet to run bigger GGUF models locally with llama.cp"
   },
   "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1fMmwwcXlDQ0F3bGVzaF96UjhyUE1GRW5xRXRwVTRWVXE5WlRxNzVWb1BreEktSFpULWtjWm1BT3VrZw?oc=5": {
     "first_seen": "2026-12-15",
@@ -1099,6 +1239,20 @@
     "status": "new",
     "times_seen": 1,
     "title": "From Geek Project to AI Infrastructure: How llama.cpp Reshaping Local LLM Ecosystems - Baidu AI Cloud"
+  },
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Neks1ZU5TQUZNaVJCVk5nMUlNT0FZaHQ3TVlUblQ4UXRpWXRDX3kxYzBDTFRyZVFuMm9NZ3RBUGlYSEtncEsxREhLOHlVdHNTbVdQeWRLbw?oc=5": {
+    "first_seen": "2026-12-28",
+    "last_score": 6.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Comparative Analysis of Local LLM Deployment Solutions: Ollama vs. vLLM vs. llama.cpp with WeChat Integration Practices "
+  },
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA3UlV6NHJxekMwV2FRZTZVT1czT014c0Vra0M2LXhtUmRhVzRVZlBYV2hzOUZ4V2ptRkV2alRsdVAzdUFBczd1ZUlOd1RUcUJ6VEUwa09oMA?oc=5": {
+    "first_seen": "2026-12-28",
+    "last_score": 4.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Comparative Analysis of Large Model Deployment Solutions: Ollama vs. vLLM vs. CPU Inference Engines - Baidu AI Cloud"
   },
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SWUVqR3FmWS00ZDdhUEpqa1N0cDd0V0hnZjdfd3FOS1ZVNzVCaUhPc2RXMS1kLWZkTEtORzhrbWZPSEhaUmJVNFNPYzh6ZnJzN2lMN0hTYTdjZmhG?oc=5": {
     "first_seen": "2026-11-16",
@@ -1198,6 +1352,13 @@
     "status": "new",
     "times_seen": 1,
     "title": "Local AI Foundation llama.cpp Reaches First v1.0.0, Signaling API Stability After 3.5 Years - BigGo Finance"
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ubm1vWkVWNzF4SS1qRHFOaUswUnVOeExkMDR3NGN3aWxNZ1lSTXNDZFZaMGstN05EY1N3b01oSDlxUFAySEZmOXd5eU95Z2kzcGhRUVhLY1ZPVzlHVnVKU2kzWEpUaTdVc1I2TmZkYlBtSFJkUWc?oc=5": {
+    "first_seen": "2026-12-28",
+    "last_score": 4.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Qwen 3.8 Flash Next Runs Locally on an RTX 4090, and llama.cpp Is the Faster Loader - BigGo Finance"
   },
   "https://news.google.com/rss/articles/CBMifkFVX3lxTE1vTWZkMzQzWHpvTkxBdzRTb3Q5STNqYzFzM2pxeE9XRkpSWWRyNFhzbGV6WE1mRTNqX3NzZmxuLWdWdFdYX3lqUUlnaGlCd0poczhfckwzTnVxaWtZME94VUNSb01EY1p1QnBGYkJmZWIxUnZQRjVqY21xSFVGZw?oc=5": {
     "first_seen": "2026-11-16",
@@ -1347,6 +1508,13 @@
     "times_seen": 1,
     "title": "A free 42x speedup for llama.cpp reveals the real 2026 AI cost lever - Startup Fortune"
   },
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa0VUMFp4VTdHdG5qZXVjOFUwSkdPTDRMdkYyNzNyQW9id0lvSDhFWWstYnNSMGFib25PZXhqRWdtNWdScUgzYk5zQldUQ1NUbEEzUzBFWTliQlI2WU9Vc3VCdWloanBrMkJLNnUxdHdVYzNmZkFJbmFzV1ZPeXprVVFfMmxvMktXTXZDNFBCWTVWOFRyaGM5RUpVQQ?oc=5": {
+    "first_seen": "2026-12-28",
+    "last_score": 4.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "NVIDIA unveils PRQ for llama.cpp with 1 to 3.5 bit weights for a new Nemotron - Pasquale Pillitteri"
+  },
   "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQjhwMjZyOGN0cmJfcUdkcHJzcEpDVTVTcTN3SUxTVjhSU3ZudkxtZG85RkkxMi1zUmo2NW42S29NSDhuY1NZNElrRWFkb2llX2FENm1qaGlNVlVYUWtOWVRZa0lkWV8xZUxUcFkzcHZvMWhIX21LTmtFdENBTTBGWVdLbDE1Z2wwdk9sczFrRkZZZTBSVUR6eFhsYjk?oc=5": {
     "first_seen": "2026-11-30",
     "last_score": 4.0,
@@ -1424,6 +1592,13 @@
     "status": "new",
     "times_seen": 1,
     "title": "Deploy decision models with llama.cpp on Amazon SageMaker AI - Amazon Web Services (AWS)"
+  },
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSkcwZ3A4bzk3Y0RIMGZVeExfd3A4a3ZEd3ZtbG1SS2dJN0JrbDF4cEhzUmhqdWhCUklBS0t1b2t6clUyYkw5RjFoZkRaVjk0eU5MODQ1dksxb3piT2pBeUJiSXVNUk5PR2dkUWRlTXJsTXhQZTI5SnVRZHgwNWtCSGFWdU9KOFQ0SW5kMVVLam5WQTVHdS1YSWkteVczWEwyWld1NHdnSUZ5bVR2?oc=5": {
+    "first_seen": "2026-12-28",
+    "last_score": 8.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Windows ML Preview Adds GGUF llama.cpp Support and Native Runtime APIs - Windows Forum"
   },
   "https://news.google.com/rss/articles/CBMirgFBVV95cUxNanZJTTFOUFh1ck1vVm1HY05qTFphVkhTOFczenpDV1c5QWpmTGxuWEFmclpTb01SZV9fS3ljcFBoSVdQODZuRkRoeFRJbmo1aG5LY1VfYVlqRW53V3NSc0N5d0E3ay12bldqWHVfenlmMHlpVnBiYUU4M2FqWHgwMm5hekxqdU1KUkZfU3N5SkpaQzJXOWlucVladWJhVlUzVUs5aDM2dFFKNHRKWHc?oc=5": {
     "first_seen": "2026-10-26",
